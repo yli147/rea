@@ -76,6 +76,7 @@ export default defineConfig({
         text: "Reference and development",
         collapsed: true,
         items: [
+          { text: "Codebase architecture", link: "/codebase-architecture" },
           { text: "MCP contracts", link: "/mcp-contracts" },
           { text: "Tool design", link: "/tool-design" },
           { text: "Testing", link: "/testing" },
