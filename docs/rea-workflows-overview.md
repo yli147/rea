@@ -15,9 +15,9 @@
 
 ## 2. REA 里的三层 Workflow（一句话简介）
 
-1. **代码级分析工作流（`src/application/`）**：由 REA 进程直接执行的确定性 TypeScript 编排逻辑，负责校验输入、调用底层引擎并封装标准化 Evidence，CLI 与 MCP 共用。
+1. **Agent 调查方法论 / Skill 层（`.agents/skills/`）**：纯 Markdown 编写的顶层决策指南，教 AI Agent 判断何时使用 REA、按目标类型分流、如何排障以及按需查阅领域文档。
 2. **MCP 引导式工作流（`src/contracts/promptContracts.ts`）**：定义在 TypeScript 中的专项任务 Prompt 模板，带参数与自动补全，运行时渲染成步骤剧本交给 AI Agent 执行。
-3. **Agent 调查方法论 / Skill 层（`.agents/skills/`）**：纯 Markdown 编写的顶层决策指南，教 AI Agent 判断何时使用 REA、按目标类型分流、如何排障以及按需查阅领域文档。
+3. **代码级分析工作流（`src/application/`）**：由 REA 进程直接执行的确定性 TypeScript 编排逻辑，负责校验输入、调用底层引擎并封装标准化 Evidence，CLI 与 MCP 共用。
 
 ---
 
