@@ -77,6 +77,7 @@ export default defineConfig({
         collapsed: true,
         items: [
           { text: "Codebase architecture", link: "/codebase-architecture" },
+          { text: "Workflows overview (ZH)", link: "/rea-workflows-overview" },
           { text: "MCP contracts", link: "/mcp-contracts" },
           { text: "Tool design", link: "/tool-design" },
           { text: "Testing", link: "/testing" },
